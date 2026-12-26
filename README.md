@@ -40,3 +40,7 @@ There is no package publisher or deployment workflow. Any future package release
 ## License
 
 Atlas is licensed under the [MIT License](LICENSE). Workspace packages should retain MIT unless the owner changes that decision.
+
+## Working in this repository
+
+[Agent guidance](AGENTS.md) · [Documentation map](docs/README.md)

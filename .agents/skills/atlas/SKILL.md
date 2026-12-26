@@ -1,6 +1,6 @@
 ---
 name: atlas
-description: Govern work in the xoroh/atlas documentation engine. Use for any Atlas task: engine package development, content-pipeline work, validation, and releases. Stops before publication, deployment, merges, and cross-repository actions.
+description: "Govern work in the xoroh/atlas documentation engine. Use for any Atlas task: engine package development, content-pipeline work, validation, and releases. Stops before publication, deployment, merges, and cross-repository actions."
 ---
 
 # atlas skill
